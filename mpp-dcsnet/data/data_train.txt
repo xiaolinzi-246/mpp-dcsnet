@@ -1,1 +1,19 @@
+Training data for MPP-DCSNet
 
+We used 12,800 face-centered patches cropped from the WIDER FACE dataset.
+Each patch measures 128 x 128 pixels and has a corresponding binary privacy
+mask of the same size. The training set contains 6,400 RGB patches and
+6,400 grayscale patches. Each mask marks the sensitive region for adaptive
+sampling and perturbation.
+
+The prepared image patches and masks are currently withheld during peer review.
+
+For training with your own data, use the following directories relative to the
+repository root:
+
+    data/train_images/    RGB or grayscale PNG patches
+    data/train_masks/     Grayscale PNG masks with matching filenames
+
+Use 255 for sensitive pixels and 0 for the background. Keep only the paired
+PNG files in these directories. The training script uses the full collection
+of image patches to initialize the sensing matrix.
