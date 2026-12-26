@@ -89,7 +89,7 @@ use `transport_v2.decode(wire, transport_key)` to recover the packet.
 
 We trained MPP-DCSNet on 12,800 face-centered patches cropped from WIDER FACE.
 See the [training data description](mpp-dcsnet/data/data_train.txt) for the
-input format. The prepared patches and masks are currently withheld during peer review.
+input format. 
 
 Install the training dependencies.
 
