@@ -6,7 +6,7 @@ mask of the same size. The training set contains 6,400 RGB patches and
 6,400 grayscale patches. Each mask marks the sensitive region for adaptive
 sampling and perturbation.
 
-The prepared image patches and masks are currently withheld during peer review.
+The prepared image patches and masks are coming soon.
 
 For training with your own data, use the following directories relative to the
 repository root:
