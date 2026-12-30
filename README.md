@@ -10,9 +10,6 @@ User B. The example also supports the optional fixed-length transport mode.
 Run all commands from the repository root, which contains both
 `examples/` and `mpp-dcsnet/`. Use Python 3.9 in a dedicated environment.
 
-If your local copy uses `mpp_dcsnet/`, replace `mpp-dcsnet` with `mpp_dcsnet`
-in the module names and paths below.
-
     python -m venv .venv
 
 Activate it with `.\.venv\Scripts\Activate.ps1` in PowerShell or
