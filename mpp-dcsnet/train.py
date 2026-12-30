@@ -157,7 +157,7 @@ def main():
         pin_memory=True,
     )
 
-    print("Performing SVD initialization on images...")
+    print("Initializing the sensing matrix...")
     image_files = sorted(glob.glob(os.path.join(IMAGE_DIR_PATH, "*.png")))
     if not image_files:
         raise FileNotFoundError(f"No training images in {IMAGE_DIR_PATH}.")
@@ -183,7 +183,7 @@ def main():
     sorted_indices = x_eig_values.real.sort(descending=True)[1]
     Phi_init = x_eig_vectors.real.t()[sorted_indices]
     Phi_init = F.normalize(Phi_init, p=2, dim=0)
-    print("SVD initialization finished.")
+    print("Sensing matrix initialization finished.")
 
     model = MPP_DCSNet(args.phase_num, args.block_size, 3, Phi_init, key_dim).to(device)
 
