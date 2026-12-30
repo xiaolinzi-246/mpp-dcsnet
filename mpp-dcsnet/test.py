@@ -142,7 +142,7 @@ def main():
         type=Path,
         help=(
             "Path to a trusted MPP-DCSNet state dictionary. "
-            "Use mpp_dcsnet/model/net_params.pkl for the provided checkpoint. "
+            "Use mpp-dcsnet/model/net_params.pkl for the provided checkpoint. "
             "Uses an untrained model if omitted."
         ),
     )
